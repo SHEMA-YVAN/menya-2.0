@@ -55,7 +55,7 @@ function toggleFaq(i) {
   <div>
     <PageHeader
       eyebrow="Get in touch"
-      title="We\u2019d love to hear from you"
+      title="We'd love to hear from you"
       subtitle="Questions, feedback or partnership ideas? Reach out and our team will get back to you soon."
     />
 
